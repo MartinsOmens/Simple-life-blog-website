@@ -1,0 +1,278 @@
+:root {
+  --clr-Background: #f8f8f8;
+  --clr-Links: #707070;
+  --clr-Title: #143774;
+  --clr-Description: #1792d2;
+
+  --clr-Secondary: #ebebeb;
+  --clr-White: #ffffff;
+  --clr-Darker: #717171;
+
+  --ff-Title: "Lora", serif;
+  --ff-Body: "Ubuntu", sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+body {
+  font-family: var(--ff-Body);
+  font-size: 1rem;
+}
+img{
+  /* max-width: 100%; */
+  display: block;
+}
+
+/* ======= HEADER SECTION ==========*/
+
+header {
+  background-color: var(--clr-Background);
+  padding: 2rem 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo h1 {
+  font-family: var(--ff-Title);
+  font-size: 1.5rem;
+  color: var(--clr-Title);
+  font-weight: 500;
+}
+.logo p {
+  font-weight: 500;
+  color: var(--clr-Description);
+  letter-spacing: 2px;
+}
+
+nav ul {
+  width: 350px;
+  display: flex;
+  justify-content: space-between;
+}
+nav li {
+  /* border: 1px solid orange; */
+  margin-left: 1rem;
+}
+nav a {
+  color: var(--clr-Darker);
+  font-weight: 500;
+  letter-spacing: 2.4px;
+  padding: 0.5rem 0;
+}
+nav a:hover {
+  color: var(--clr-Description);
+}
+.current-page {
+  border-bottom: 1px solid var(--clr-Title);
+}
+
+/* =======
+  CONTENTS SECTION
+==========*/
+
+.contents {
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ======= Main ==========*/
+main {
+  margin-right: 2rem;
+}
+main h2 {
+  color: var(--clr-Title);
+  font-family: var(--ff-Title);
+}
+main h3 {
+  color: var(--clr-Title);
+  font-family: var(--ff-Title);
+}
+main p {
+  color: var(--clr-Links);
+}
+main a {
+  color: var(--clr-Description);
+  text-decoration: underline;
+}
+
+/* ======= lead-content-wrap-1 ==========*/
+.lead-content-wrap-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lead-img {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.info-date {
+  display: flex;
+  gap: 0.5rem;
+}
+.first-date {
+  border-right: 1px solid var(--clr-Darker);
+}
+
+.info-text {
+  margin: 20px 0;
+  border-bottom: 1px solid var(--clr-Darker);
+  padding-bottom: 1.5rem;
+}
+
+.info-text h2 {
+  margin-bottom: 1rem;
+}
+
+.info-text p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.reading-link {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* ======= lead-content-wrap-2 ==========*/
+
+.lead-content-wrap-2 {
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.box-content {
+  margin: 0.5rem 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.box-img {
+  width: 250px;
+  margin-right: 1rem;
+}
+
+.box-content-text h3 {
+  margin-bottom: 1rem;
+}
+.box-content-text p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+/* ======= Aside-wrap==========*/
+
+aside {
+  display: flex;
+  flex-direction: column;
+}
+
+.sect-1 {
+  width: 100%;
+  background-color: var(--clr-Secondary);
+  padding: 1rem;
+}
+
+.aside-contents {
+  background-color: var(--clr-White);
+  padding: 1rem;
+}
+.aside-contents h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--clr-Title);
+}
+.aside-contents p {
+  color: var(--clr-Title);
+  line-height: 1.5;
+  font-family: var(--ff-Title);
+}
+.about-img {
+  width: 150px;
+  margin-bottom: 1rem;
+}
+
+.sect-2 {
+  width: 100%;
+  background-color: var(--clr-Secondary);
+  padding: 1rem;
+  margin-top: 3rem;
+}
+.aside-margin {
+  border-bottom: 1px solid var(--clr-Darker);
+  padding-bottom: 1rem;
+}
+.sect-2 h3 {
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: var(--clr-Title);
+}
+
+/* ======= Footer==========*/
+footer {
+  background-color: var(--clr-Title);
+  color: var(--clr-White);
+  text-align: center;
+  padding: 2rem 0;
+  font-weight: 500;
+}
+.ownership {
+  margin-top: 0.5rem;
+}
+
+/* ======= Responsive==========*/
+
+@media (max-width: 670px) {
+  header {
+    text-align: center;
+  }
+  .container {
+    flex-direction: column;
+  }
+  nav ul {
+    flex-direction: column;
+  }
+  nav li {
+    margin: 0.5rem 0;
+  }
+  .contents {
+    flex-direction: column;
+  }
+  main {
+    margin: 0;
+  }
+
+  .box-content {
+    flex-direction: column;
+    width: 100%;
+    margin: 1rem 0;
+  }
+  .box-img {
+    width: 100%;
+  }
+  .about-img {
+    width: 100%;
+  }
+}
